@@ -11,11 +11,9 @@ Modern responsive website for a manicure & pedicure studio.
 ## 📸 Screenshots
 
 <p align="center">
-  <img width="200" alt="LUNA screenshot 1" src="https://github.com/user-attachments/assets/80bc2374-da33-442f-be58-83a49e44ed85" />
-  &nbsp;
-  <img width="200" alt="LUNA screenshot 2" src="https://github.com/user-attachments/assets/98912c0f-2376-4446-8952-b5e8088a837b" />
-  &nbsp;
-  <img width="200" alt="LUNA screenshot 3" src="https://github.com/user-attachments/assets/c53b587d-c42c-49ea-85f9-9bcbbf32026d" />
+  <img width="220" alt="LUNA screenshot 1" src="https://github.com/user-attachments/assets/98912c0f-2376-4446-8952-b5e8088a837b" />
+  &nbsp;&nbsp;
+  <img width="220" alt="LUNA screenshot 2" src="https://github.com/user-attachments/assets/c53b587d-c42c-49ea-85f9-9bcbbf32026d" />
 </p>
 
 ## ✨ Features / Возможности
